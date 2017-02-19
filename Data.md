@@ -7,6 +7,19 @@ Source: Eric Topol, The Patient Will See You Now
 
 The starting categories will be those which are most widely available to people. New categories will be added as data becomes available.
 
+## Phenome
+
+This includes data such as:
+* Age
+* Gender
+* Occupation
+* Family History
+* Medications
+* Symptoms
+* Diagnoses
+* Operations
+
+
 ## Physiome
 
 This includes data such as the following:
