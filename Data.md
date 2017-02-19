@@ -41,3 +41,9 @@ This includes imaging data such as the following:
 * Pathology
   * Histology
   * Stains
+
+## Genome
+
+This includes genetic data such as the following:
+* Whole genome sequence
+* SNPs
